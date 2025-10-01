@@ -1,0 +1,31 @@
+NON-COMMERCIAL SOFTWARE LICENSE (2025) — Shekhar
+
+Copyright (c) 2025 Shekhar
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify and redistribute the Software **only for non-commercial purposes**, subject to the following conditions:
+
+1. Non-Commercial Use Only
+   - The Software may not be used, sold, leased, sublicensed, distributed,
+     or otherwise commercially exploited for any direct or indirect commercial purpose.
+   - "Commercial purpose" includes, but is not limited to, use in a product or service
+     that is offered for a fee, use in a hosted or managed service that charges users,
+     or use by an entity whose primary purpose is to generate revenue.
+
+2. Attribution
+   - Redistributions of the Software (in source or binary form) must include this
+     license text and retain the above copyright notice and this permission notice.
+
+3. No Warranty
+   - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+     IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+     AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
+
+
+
+5. Contact for Commercial Licensing
+   - For any commercial use, please contact the copyright holder at: shekharxsingh57@gmail.com
+
+END OF LICENSE
